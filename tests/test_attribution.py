@@ -1,5 +1,9 @@
-import sqlite3, pytest
+import sqlite3
+
+import pytest
+
 from src.attribution import contributions, summary
+
 
 @pytest.fixture
 def con():
@@ -15,6 +19,7 @@ def con():
     """)
     return c
 
+
 def test_effects_sum_to_total_change(con):
     s = summary(contributions(con))
     assert s["E1"] == 8 and s["E2"] == 17
@@ -23,9 +28,11 @@ def test_effects_sum_to_total_change(con):
         d = s["disc_shapley" if k == "shapley" else f"disc_{k}"]
         assert w + d == pytest.approx(s["dE"])
 
+
 def test_disclosure_effect_only_from_label_changes(con):
     rows = {r["ticker"]: r for r in contributions(con)}
     assert rows["A"]["disc_eff_a"] == 0 and rows["B"]["disc_eff_a"] == 5
+
 
 def test_strict_level_excludes_qualitative(con):
     s = summary(contributions(con, min_level=2))

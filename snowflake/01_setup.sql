@@ -12,7 +12,7 @@ CREATE OR REPLACE TABLE HOLDINGS (
   AS_OF       DATE,             -- N-PORT report date
   NAME        VARCHAR,
   CUSIP       VARCHAR,
-  TICKER      VARCHAR,          -- NULL for holdings outside the 27 labeled companies
+  TICKER      VARCHAR,          -- NULL for holdings outside the 28 labeled companies
   VALUE_USD   FLOAT,
   WEIGHT_PCT  FLOAT             -- % of fund net assets
 );
