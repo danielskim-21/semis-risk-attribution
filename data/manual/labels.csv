@@ -1,0 +1,57 @@
+ticker,period,label,level,note
+ADI,t1,borderline,0,'Have had adverse effect' is bundled with tariffs/taxes; export-specific statements say restrictions 'may limit'.
+ADI,t2,O,1,"States expanded export restrictions limit our ability to sell to certain Chinese companies (present, realized)."
+ALGM,t1,X,0,Only conditional risk language about export licenses and lost sales; no realized impact.
+ALGM,t2,X,0,Mentions US/China restrictions generally and China sales share; no stated impact on company.
+AMAT,t1,O,1,"Inability to obtain licenses has limited markets; a customer was Entity-listed, requiring additional licenses."
+AMAT,t2,O,2,Oct 7 2022 rules lowered FY22 China sales; estimates up to $2.5B lower FY23 China sales.
+AMD,t1,O,1,Its own THATIC joint ventures were added to the Entity List in June 2019; company complying.
+AMD,t2,O,2,BIS requirements prevent shipping MI250 and MI250X to China and Russia without a license.
+AVGO,t1,O,1,Export restrictions on Huawei required suspending sales; adverse impact on revenue already occurred.
+AVGO,t2,O,1,Huawei export restrictions required suspending sales to Huawei; entity-list actions have had adverse effect.
+CDNS,t1,O,1,2019 Entity List placement of customers limited ability to deliver products; restrictions have had adverse effect.
+CDNS,t2,O,1,"States company has been impacted by expanded 2022 restrictions, though expects impact to be limited."
+CRUS,t1,O,1,"Certain Chinese customers added to Entity List, which limits ability to support them; licenses obtained."
+CRUS,t2,O,1,Chinese customers added to Entity List limits ability to support them; names Oct 7 2022 rule.
+ENPH,t1,X,0,Only generic list of risks including delays obtaining export licenses.
+ENPH,t2,X,0,Only generic list of risks including delays obtaining export licenses.
+INTC,t1,O,1,Restrictions on certain Chinese customers have reduced our sales; IOTG revenue hit by Entity List considerations.
+INTC,t2,O,1,US restrictions on certain Chinese customers 'have reduced our sales'.
+JBL,t1,X,0,Single generic bullet on burden of complying with export controls.
+JBL,t2,X,0,Single generic bullet on burden of complying with export controls.
+KLAC,t1,borderline,0,"Names Entity-listed customers restricting sales without license, but says rules not significantly impacted operations."
+KLAC,t2,O,1,BIS rules 'have had an impact' on selling to certain China customers; Oct 2022 rules require licenses.
+LRCX,t1,O,1,Expanded license requirements have limited market and adversely impacted revenues; licenses required for SMIC.
+LRCX,t2,O,1,"Rules have limited market and revenues; licenses required for SMIC, YMTC, CXMT."
+LSCC,t1,O,1,Licensing requirement on a China customer has limited ability to do business with it.
+LSCC,t2,O,1,Licensing requirement with denial policy has limited business with a China customer; Aug 2020 licensing.
+MCHP,t1,O,1,"Ceased Russia/Belarus shipments, sales there negatively impacted; 2020 military end-use rule covers more products."
+MCHP,t2,borderline,0,raters split: A=borderline / B=X
+MPWR,t1,borderline,0,raters split: A=borderline / B=X
+MPWR,t2,borderline,0,raters split: A=borderline / B=X
+MRVL,t1,O,1,Entity List additions dampened demand; some licenses were denied; restrictions limited sales to China customers.
+MRVL,t2,O,1,Entity List additions dampened demand; some licenses were denied; restrictions limited sales to China customers.
+MTSI,t1,borderline,0,raters split: A=borderline / B=X
+MTSI,t2,O,1,Experienced difficulties or inability to ship products to certain countries and customers under new rules.
+MU,t1,O,2,Restrictions from Sept 15 2020 prevent shipping to Huawei (~10% of Q4 2020 revenue); reduced sales.
+MU,t2,borderline,0,"Says government has restricted sales to certain of its customers, but impact stated only as possible."
+MXL,t1,O,1,Ceased business with Huawei affiliates in 2019/2020; expects adverse revenue effect from Huawei prohibition.
+MXL,t2,O,1,Restricted shipments to certain Chinese companies Oct 2022; ceased Huawei business; says impact not material.
+NVDA,t1,O,1,Sanctions/export controls have blocked products into Russia; company ceased product sales to Russia.
+NVDA,t2,O,2,"Q3 FY23 license requirements specifically impact A100, H100, DGX and A100X exports to China/Russia."
+NXPI,t1,O,1,"In 2020, due to US regulations, ceased shipments to Huawei pending export licenses."
+NXPI,t2,O,1,Ceased shipments to Huawei in 2020 due to US regulations; notes Oct 2022 restrictions.
+ON,t1,X,0,Only compliance statements and possible future impact; compliance costs not material.
+ON,t2,X,0,Only compliance statements and possible future impact; compliance costs not material.
+PI,t1,X,0,Generic statement that failure to obtain export licenses may harm sales.
+PI,t2,borderline,0,"Names new chip rules and Russia controls requiring extra diligence, but harm only 'may' occur."
+QCOM,t1,O,1,Entity-list actions have in the past and currently limit business with certain Chinese customers.
+QCOM,t2,borderline,0,raters split: A=O / B=borderline
+SWKS,t1,O,1,Huawei Entity Listing resulted in suspending shipments to Huawei and other customers.
+SWKS,t2,O,1,Entity List additions limit sales to certain entities and 'have negatively impacted' product sales.
+TER,t1,O,1,"Compliance with China customer restrictions 'has limited our sales', though elsewhere 'not significantly'."
+TER,t2,O,1,"Oct 7 2022 rules impact tester sales and China operations; YMTC/CXMT, Huawei listings hurt business."
+TXN,t1,borderline,0,Present-tense 'trade tensions impact our ability to deliver into China' but not tied to export controls specifically.
+TXN,t2,X,0,Geopolitical tensions 'may impact' delivery; only potential effect.
+DIOD,t1,X,0,no export-control passages found
+DIOD,t2,X,0,no export-control passages found
