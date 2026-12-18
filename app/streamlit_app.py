@@ -83,10 +83,10 @@ with st.sidebar:
 s, df = run(FUNDS[fund_label], min_level, borderline_as)
 
 c1, c2, c3, c4 = st.columns(4)
-c1.metric("Exposure, Aug 2022", f"{s['E1']:.1f}%")
-c2.metric("Exposure, Aug 2023", f"{s['E2']:.1f}%", f"{s['dE']:+.1f}pp")
-c3.metric("From disclosure changes", f"{s['disc_shapley']:+.1f}pp")
-c4.metric("From weight changes", f"{s['weight_shapley']:+.1f}pp")
+c1.metric("Exposure 2022", f"{s['E1']:.1f}%")
+c2.metric("Exposure 2023", f"{s['E2']:.1f}%", f"{s['dE']:+.1f}pp")
+c3.metric("Disclosures (pp)", f"{s['disc_shapley']:+.1f}", help="Part of the change caused by companies' 10-K disclosures changing")
+c4.metric("Weights (pp)", f"{s['weight_shapley']:+.1f}", help="Part of the change caused by the fund's portfolio weights moving")
 st.caption(f"Exposure = share of fund net assets in holdings flagged as exposed. "
            f"Labeled holdings cover {s['covered_w1']:.0f}% / {s['covered_w2']:.0f}% of the fund at the two dates. "
            f"The two effects are the average of both calculation orders (ordering A: disclosure "

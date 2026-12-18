@@ -1,5 +1,7 @@
 # Semiconductor Export-Control Risk Attribution
 
+**▶ Live demo: [semis-risk-dkim.streamlit.app](https://semis-risk-dkim.streamlit.app)** — switch the fund and the label definition, and read the 10-K passages behind each label.
+
 ![tests](../../actions/workflows/tests.yml/badge.svg)
 
 **Did a semiconductor fund's exposure to China export-control risk change because its portfolio weights moved, or because the companies it holds started disclosing concrete impacts?**
